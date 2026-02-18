@@ -10,6 +10,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 ```bash
 uv venv 
+uv sync
 ```
 
 ### 1.3 Create .env file with proper data
