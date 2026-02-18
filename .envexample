@@ -1,0 +1,4 @@
+API_KEY=<api_key>
+POSTGRES_USER=<username>
+POSTGRES_PASSWORD=<password>
+POSTGRES_DB=<default_database>
